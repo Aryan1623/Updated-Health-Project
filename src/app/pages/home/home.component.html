@@ -1,0 +1,5 @@
+<h2>Health Scan</h2>
+
+<app-face-scan (scanComplete)="onScanComplete($event)"></app-face-scan>
+
+<app-report *ngIf="result" [data]="result"></app-report>

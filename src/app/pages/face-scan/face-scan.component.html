@@ -1,0 +1,13 @@
+<div class="scan-container">
+  <video #video autoplay playsinline></video>
+  <canvas #canvas hidden></canvas>
+
+  <div class="controls">
+    <button (click)="startCamera()">Start Scan</button>
+    <button (click)="captureAndAnalyze()" [disabled]="loading">
+      Capture & Analyze
+    </button>
+  </div>
+
+  <p *ngIf="loading">Analyzing...</p>
+</div>
